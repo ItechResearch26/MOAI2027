@@ -105,8 +105,8 @@
     <tr>
       <td align="center"><b>6</b></td>
       <td><b>Мәліметтерді визуализациялау</b><br><sub>Matplotlib және Seaborn негіздері. Графиктер түрлері және безендіру</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1luLsLLwG1EcCacuSklUh-LYt-3BcoW9x?hl=ru">📝 Дәріс жазбасы</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1ZUnmT0yfikGS3x500dktls-WeRODXWgs?hl=ru">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
   </tbody>
@@ -150,15 +150,15 @@
     <tr>
       <td align="center"><b>7</b></td>
       <td><b>EDA әдіснамасы</b><br><sub>Мәліметтерді тазалау, статистикалық сипаттама, корреляциялық талдау, аномалияларды анықтау</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1mcC8mDyb5MG76T_OA_Km1-XFobqV9TIk?hl=ru">📝 Дәріс жазбасы</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1Qaj7S_wkzKomEwDigeZRCW0GjwSRVW9F?hl=ru">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
     <tr>
       <td align="center"><b>8</b></td>
       <td><b>Feature Engineering</b><br><sub>Сандық және категориялық белгілерді өңдеу, шкалалау (Standardization, Normalization), кодтау (One-Hot, Label, Target Encoding)</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1ZuH6oQHUoZFxGI3sEhdjF6M2p1LwV0hH?hl=ru">📝 Дәріс жазбасы</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1IaUicfEgnQOG0MpuNNjYeS16_fDSffnk?hl=ru">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
   </tbody>
@@ -181,22 +181,22 @@
     <tr>
       <td align="center"><b>9</b></td>
       <td><b>ML кіріспе және Linear Regression</b><br><sub>Бақылаулы және бақылаусыз оқыту түрлері. Linear Regression моделі, градиенттік түсу. Scikit-learn кітапханасымен танысу</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1ixB_WF8F27CWut2IGrFE-22xmay23G7d?hl=ru">📝 Дәріс жазбасы</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1STPkMHbUidxFGA2-QTH8XwuooMGZqyA_?hl=ru">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
     <tr>
       <td align="center"><b>10</b></td>
       <td><b>Классификация негіздері</b><br><sub>Logistic Regression, K-Nearest Neighbors (KNN). Decision Boundary түсінігі, ықтималдықты калибрлеу</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1wNVkknauVFy-AlkfNFpdhOsHewX5Ve_Z?hl=ru">📝 Дәріс жазбасы</a></td>
+      <td><a href="https://drive.google.com/drive/folders/1AHwl0aYHHTGVRIuls7pkFAcu4ucI1rbB?hl=ru">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
     <tr>
       <td align="center"><b>11</b></td>
       <td><b>Модельді бағалау</b><br><sub>Оқыту/тест/валидация бөлу, кросс-валидация, метрикалар (accuracy, precision, recall, F1-score, confusion matrix, ROC-AUC)</sub></td>
-      <td><a href="#">📝 Дәріс жазбасы</a></td>
-      <td><a href="#">💻 Практика</a></td>
+      <td><a href="">📝 Дәріс жазбасы</a></td>
+      <td><a href="">💻 Практика</a></td>
       <td><a href="#">🧩 СӨЖ</a></td>
     </tr>
     <tr>

@@ -107,7 +107,7 @@
       <td><b>Мәліметтерді визуализациялау</b><br><sub>Matplotlib және Seaborn негіздері. Графиктер түрлері және безендіру</sub></td>
       <td><a href="https://drive.google.com/drive/folders/1luLsLLwG1EcCacuSklUh-LYt-3BcoW9x?hl=ru">📝 Дәріс жазбасы</a></td>
       <td><a href="https://drive.google.com/drive/folders/1ZUnmT0yfikGS3x500dktls-WeRODXWgs?hl=ru">💻 Практика</a></td>
-      <td><a href="#">🧩 СӨЖ</a></td>
+      <td><a href="https://drive.google.com/file/d/1FM4c2Xd4Py1XK1jxHCDFkwTVSfxIWbwN/view?usp=drive_link">🧩 СӨЖ</a></td>
     </tr>
   </tbody>
 </table>

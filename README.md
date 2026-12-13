@@ -152,7 +152,7 @@
       <td><b>EDA әдіснамасы</b><br><sub>Мәліметтерді тазалау, статистикалық сипаттама, корреляциялық талдау, аномалияларды анықтау</sub></td>
       <td><a href="https://drive.google.com/drive/folders/1mcC8mDyb5MG76T_OA_Km1-XFobqV9TIk?hl=ru">📝 Дәріс жазбасы</a></td>
       <td><a href="https://drive.google.com/drive/folders/1Qaj7S_wkzKomEwDigeZRCW0GjwSRVW9F?hl=ru">💻 Практика</a></td>
-      <td><a href="#">🧩 СӨЖ</a></td>
+      <td><a href="https://drive.google.com/file/d/1yNVKSD5tUmWSFadBNK8zqUXoWlsm3ZE-/view?usp=drive_link">🧩 СӨЖ</a></td>
     </tr>
     <tr>
       <td align="center"><b>8</b></td>

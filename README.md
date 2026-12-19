@@ -159,7 +159,7 @@
       <td><b>Feature Engineering</b><br><sub>Сандық және категориялық белгілерді өңдеу, шкалалау (Standardization, Normalization), кодтау (One-Hot, Label, Target Encoding)</sub></td>
       <td><a href="https://drive.google.com/drive/folders/1ZuH6oQHUoZFxGI3sEhdjF6M2p1LwV0hH?hl=ru">📝 Дәріс жазбасы</a></td>
       <td><a href="https://drive.google.com/drive/folders/1IaUicfEgnQOG0MpuNNjYeS16_fDSffnk?hl=ru">💻 Практика</a></td>
-      <td><a href="#">🧩 СӨЖ</a></td>
+      <td><a href="https://drive.google.com/file/d/1eIM3-MCOfVJyBVFJ_tYgg3MnvUauiA6X/view?usp=drive_link">🧩 СӨЖ</a></td>
     </tr>
   </tbody>
 </table>
